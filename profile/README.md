@@ -23,19 +23,9 @@ We are the **TaoLiveAIGC** Team at [Taobao & Tmall, Alibaba Group](https://www.a
 
 ### 🎥 Video Generation
 
-- 🚀 **[TaoMate-RefVSR](https://github.com/TaoLiveAIGC/TaoMate-RefVSR)** — Reference-based video super-resolution to 2K in two steps.  
-  [![Project Page and Demos](https://img.shields.io/badge/Project%20Page-Demos-blue)](https://taoliveaigc.github.io/TaoMate-RefVSR/) [![GitHub Stars](https://img.shields.io/github/stars/TaoLiveAIGC/TaoMate-RefVSR?style=social&label=GitHub+Stars)](https://github.com/TaoLiveAIGC/TaoMate-RefVSR)
-
-  **2026/12/04** · The [interactive demos](https://taoliveaigc.github.io/TaoMate-RefVSR/#collection) compare the input and restored videos on product lettering, fine details, and long clips. [Inference code, paper, and model weights are coming soon.](https://github.com/TaoLiveAIGC/TaoMate-RefVSR#release-status)
-
-  <details>
-  <summary>Authors &amp; contact</summary>
-
-  [Xinyang Li](mailto:lyon.lxy@taobao.com), [Zeran Xu](mailto:xuzeran.xzr@taobao.com), Bihan Li, Qiaonan Li, Qijun Gan, Chenwei Zhang, [Meiguang Jin](mailto:meiguang.jmg@taobao.com), Junfeng Ma
-
-  **Email** · [lyon.lxy@taobao.com](mailto:lyon.lxy@taobao.com) · [xuzeran.xzr@taobao.com](mailto:xuzeran.xzr@taobao.com) · [meiguang.jmg@taobao.com](mailto:meiguang.jmg@taobao.com)
-
-  </details>
+- 🚀**TaoMate-RefVSR**: Reference-Based Two-Step Video Super-Resolution  
+  [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://taoliveaigc.github.io/TaoMate-RefVSR/)  [![GitHub Stars](https://img.shields.io/github/stars/TaoLiveAIGC/TaoMate-RefVSR?style=social&label=GitHub+Stars)](https://github.com/TaoLiveAIGC/TaoMate-RefVSR/)
+   - 🤩2026/12/04: Our [interactive demos](https://taoliveaigc.github.io/TaoMate-RefVSR/#collection) show two-step restoration to 2K for product lettering, fine details, and long videos. [Inference code, paper, and weights are coming soon.](https://github.com/TaoLiveAIGC/TaoMate-RefVSR#release-status)
 
 - 🚀**TaoMate-HD**: Progressive-Resolution Autoregressive Audio-Video Generation  
   [![arXiv](https://img.shields.io/badge/arXiv-Paper-red.svg)](https://arxiv.org/abs/2611.03394) 
