@@ -44,12 +44,14 @@ We are the **TaoLiveAIGC** Team at [Taobao & Tmall, Alibaba Group](https://www.a
 - 🚀**TaoMate-FVSR**: Audio-Guided Facial Video Restoration  
   [![arXiv](https://img.shields.io/badge/arXiv-Paper-red.svg)](https://arxiv.org/abs/2611.03393) 
   [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://taoliveaigc.github.io/TaoMate-FVSR/) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Model-yellow)](https://huggingface.co/TaoLiveAIGC/TaoMate-FVSR)  [![GitHub Stars](https://img.shields.io/github/stars/TaoLiveAIGC/TaoMate-FVSR?style=social&label=GitHub+Stars)](https://github.com/TaoLiveAIGC/TaoMate-FVSR/)
+   - 🤩2026/12/04: The [**TaoMate-RefVSR**](https://github.com/TaoLiveAIGC/TaoMate-RefVSR) [interactive demos](https://taoliveaigc.github.io/TaoMate-RefVSR/#collection) are live. Compare input videos with two-step 2K restorations of product lettering, fine details, and long clips.
 
 - 🚀**TaoMate-H3**: TaoMate training with MiniMax H3. Streaming video generation with 3-step LoRA.   
    [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Model-yellow)](https://huggingface.co/collections/TaoLiveAIGC/taomate-h3)  [![ModelScope](https://img.shields.io/badge/ModelScope-Model-white?labelColor=%23EF3D5D)](https://modelscope.ai/models/TaoLiveAIGC/TaoMate-H3)  [![GitHub Stars](https://img.shields.io/github/stars/TaoLiveAIGC/TaoMate-H3?style=social&label=GitHub+Stars)](https://github.com/TaoLiveAIGC/TaoMate-H3)
    - 🤩2026/12/04: We introduce [**TaoMate-RefVSR**](https://github.com/TaoLiveAIGC/TaoMate-RefVSR), built on H3-Ref2VA for reference-based video super-resolution to 2K in two steps. Explore the [interactive demos](https://taoliveaigc.github.io/TaoMate-RefVSR/#collection).
    - 🤩2026/12/01: We’ve released the latest **TaoMate-F1** [weights](https://huggingface.co/TaoLiveAIGC/TaoMate-H3-FL2VA) for streaming audio-visual generation from first and last frames. Our [paper](https://arxiv.org/abs/2611.38003) and [demo](https://gatswei.github.io/Taomate-F1-Demo/) are now available.
    - 🤩2026/11/10: We introduce the first streaming [Ref2AV](https://huggingface.co/TaoLiveAIGC/TaoMate-R1) model, **TaoMate-R1**. Image and video references guide three-step generation of video and sound together. [![arXiv](https://img.shields.io/badge/arXiv-Paper-red.svg)](https://arxiv.org/abs/2611.14307) 
+   - 🤩2026/11/03: We released the inference code for [**TaoMate-FVSR**](https://github.com/TaoLiveAIGC/TaoMate-FVSR), which uses audio and visual references to restore faces in video. See the [paper](https://arxiv.org/abs/2611.03393) and [before-and-after demos](https://taoliveaigc.github.io/TaoMate-FVSR/).
    - 🤩2026/10/15: We release the first streaming [FL2AV](https://huggingface.co/TaoLiveAIGC/TaoMate-H3-FL2VA) model. Have fun! ❤️
    - 🤩2026/09/08: We first migrate MiniMax H3 to TaoMate (T2AV) for streaming, with the complete streaming FL2AV and Ref2AV on the way, please stay tuned.
 
