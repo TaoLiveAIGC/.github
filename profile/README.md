@@ -24,8 +24,9 @@ We are the **TaoLiveAIGC** Team at [Taobao & Tmall, Alibaba Group](https://www.a
 ### 🎥 Video Generation
 
 - 🚀**TaoMate-RefVSR**: Reference-Based Two-Step Video Super-Resolution  
-  [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://taoliveaigc.github.io/TaoMate-RefVSR/)  [![GitHub Stars](https://img.shields.io/github/stars/TaoLiveAIGC/TaoMate-RefVSR?style=social&label=GitHub+Stars)](https://github.com/TaoLiveAIGC/TaoMate-RefVSR/)
-   - 🤩2026/12/04: Our [interactive demos](https://taoliveaigc.github.io/TaoMate-RefVSR/#collection) show two-step restoration to 2K for product lettering, fine details, and long videos. [Inference code, paper, and weights are coming soon.](https://github.com/TaoLiveAIGC/TaoMate-RefVSR#release-status)
+  [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://taoliveaigc.github.io/TaoMate-RefVSR/) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Model-yellow)](https://huggingface.co/TaoLiveAIGC/TaoMate-RefVSR)  [![GitHub Stars](https://img.shields.io/github/stars/TaoLiveAIGC/TaoMate-RefVSR?style=social&label=GitHub+Stars)](https://github.com/TaoLiveAIGC/TaoMate-RefVSR/)
+   - 🤩2026/12/12: The [**TaoMate-RefVSR weights**](https://huggingface.co/TaoLiveAIGC/TaoMate-RefVSR) are now available on Hugging Face. Download the generator adapter and paired latent upsampler for two-step 2K video super-resolution.
+   - 🤩2026/12/04: Our [interactive demos](https://taoliveaigc.github.io/TaoMate-RefVSR/#collection) show two-step restoration to 2K for product lettering, fine details, and long videos.
 
 - 🚀**TaoMate-HD**: Progressive-Resolution Autoregressive Audio-Video Generation  
   [![arXiv](https://img.shields.io/badge/arXiv-Paper-red.svg)](https://arxiv.org/abs/2611.03394) 
